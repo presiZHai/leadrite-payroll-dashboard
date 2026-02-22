@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: super-leadrite-dashboard
+    env: node
+    startCommand: node backend/server.js
